@@ -1,1 +1,0 @@
-# Makine_Ogrenmesi_Proje_Odevi
